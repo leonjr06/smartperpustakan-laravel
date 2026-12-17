@@ -1,0 +1,335 @@
+/* =========================================
+   SMART PERPUSTAKAAN - DASHBOARD ADMIN
+   CENTERED DESKTOP LAYOUT
+========================================= */
+
+:root {
+    --dashboard-primary: #17452f;
+    --dashboard-primary-dark: #103522;
+    --dashboard-light: #eaf2ec;
+    --dashboard-background: #f3f6f3;
+    --dashboard-white: #ffffff;
+    --dashboard-text: #26382d;
+    --dashboard-muted: #829087;
+    --dashboard-border: #e5ebe6;
+}
+
+/* =========================================
+   CONTAINER UTAMA DASHBOARD
+========================================= */
+
+.dashboard-page {
+    width: 100%;
+    max-width: 1400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========================================
+   INFORMASI ADMIN
+========================================= */
+
+.dashboard-user {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+    color: var(--dashboard-primary);
+    font-weight: 600;
+}
+
+.dashboard-user form {
+    margin: 0;
+}
+
+/* =========================================
+   NAVIGASI DASHBOARD
+========================================= */
+
+.dashboard-nav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 20px 0 30px;
+    padding: 8px;
+    background: var(--dashboard-white);
+    border: 1px solid var(--dashboard-border);
+    border-radius: 12px;
+}
+
+.dashboard-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 18px;
+    text-decoration: none;
+    color: #53645a;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.dashboard-nav a:hover,
+.dashboard-nav a.active {
+    background: var(--dashboard-primary);
+    color: var(--dashboard-white);
+}
+
+.dashboard-nav .disabled-link {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   JUDUL DASHBOARD
+========================================= */
+
+.dashboard-heading {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.dashboard-heading h1 {
+    color: var(--dashboard-primary);
+    font-size: 27px;
+    margin: 0 0 7px;
+}
+
+.dashboard-heading p {
+    color: #718078;
+    margin: 0;
+    font-size: 14px;
+}
+
+.dashboard-date {
+    color: #53645a;
+    font-size: 13px;
+    background: var(--dashboard-light);
+    padding: 10px 15px;
+    border-radius: 8px;
+    white-space: nowrap;
+}
+
+/* =========================================
+   KARTU STATISTIK
+========================================= */
+
+.stat-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 23px;
+    background: var(--dashboard-white);
+    border: 1px solid var(--dashboard-border);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(20, 50, 30, 0.04);
+}
+
+.stat-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--dashboard-light);
+    border-radius: 12px;
+    font-size: 22px;
+}
+
+.stat-card p {
+    margin: 0 0 7px;
+    color: #718078;
+    font-size: 13px;
+}
+
+.stat-card h2 {
+    margin: 0;
+    color: var(--dashboard-primary);
+    font-size: 27px;
+}
+
+/* =========================================
+   GRAFIK STATISTIK
+========================================= */
+
+.chart-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.dashboard-card {
+    width: 100%;
+    min-width: 0;
+    background: var(--dashboard-white);
+    padding: 23px;
+    border: 1px solid var(--dashboard-border);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(20, 50, 30, 0.04);
+}
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.card-heading h3 {
+    margin: 0;
+    color: var(--dashboard-primary);
+    font-size: 17px;
+}
+
+.card-heading span,
+.card-heading p {
+    color: #87938b;
+    font-size: 12px;
+}
+
+.card-heading p {
+    margin: 6px 0 0;
+}
+
+.chart-container {
+    position: relative;
+    height: 270px;
+    width: 100%;
+}
+
+/* =========================================
+   PENGUNJUNG TERBARU
+========================================= */
+
+.latest-card {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.view-all {
+    color: var(--dashboard-primary);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.view-all:hover {
+    text-decoration: underline;
+}
+
+.empty-data {
+    text-align: center;
+    padding: 25px !important;
+    color: #87938b;
+}
+
+/* =========================================
+   TABLET DAN LAPTOP KECIL
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .dashboard-page {
+        max-width: 100%;
+    }
+
+    .stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   PONSEL
+========================================= */
+
+@media (max-width: 600px) {
+
+    .dashboard-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .dashboard-date {
+        white-space: normal;
+    }
+
+    .dashboard-user {
+        justify-content: flex-start;
+        gap: 8px;
+        font-size: 12px;
+    }
+
+    .stat-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 17px;
+    }
+
+    .dashboard-nav {
+        gap: 3px;
+        margin: 15px 0 22px;
+    }
+
+    .dashboard-nav a {
+        padding: 9px 10px;
+        font-size: 12px;
+    }
+
+    .dashboard-card {
+        padding: 16px;
+    }
+
+    .chart-container {
+        height: 230px;
+    }
+
+    .card-heading h3 {
+        font-size: 15px;
+    }
+
+    /* STATUS JAM KELUAR */
+    .status-pending {
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 6px;
+        background: #fff4df;
+        color: #9a6818;
+        font-size: 11px;
+        font-weight: 600;
+    }
+
+    /* PASTIKAN DASHBOARD BERADA DI TENGAH */
+    .dashboard-page {
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+}
